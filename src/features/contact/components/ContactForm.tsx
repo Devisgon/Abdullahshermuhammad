@@ -7,7 +7,7 @@ import { FormField } from '@/components/ui/FormField';
 import { FormCard } from '@/components/ui/FormCard';
 import { submitLead } from '@/lib/lead-form';
 
-const initial = { name: '', email: '', company: '', website: '', businessType: '', bottleneck: '', currentTools: '', timeline: '', details: '', websiteConfirm: '' };
+const initial = { name: '', email: '', phone: '', company: '', website: '', businessType: '', bottleneck: '', currentTools: '', timeline: '', details: '', websiteConfirm: '' };
 const submitClass = 'mt-7 inline-flex min-h-12 items-center justify-center gap-2 rounded bg-action px-5 py-3 text-sm font-bold text-white hover:bg-accent disabled:cursor-wait disabled:opacity-60';
 
 export function ContactForm({ kind = 'project' }: { kind?: 'project' | 'review' }) {
@@ -56,6 +56,9 @@ export function ContactForm({ kind = 'project' }: { kind?: 'project' | 'review' 
           <input required type="email" maxLength={200} autoComplete="email" value={form.email} onChange={event => set('email', event.target.value)} />
         </FormField>
       </div>
+      <FormField label="Phone number *">
+        <input required type="tel" name="phone" autoComplete="tel" maxLength={32} pattern=".*[0-9].*" title="Enter a phone number including digits." value={form.phone} onChange={event => set('phone', event.target.value)} />
+      </FormField>
       <div className="grid gap-5 sm:grid-cols-2">
         <FormField label="Company *">
           <input required minLength={2} maxLength={150} autoComplete="organization" value={form.company} onChange={event => set('company', event.target.value)} />

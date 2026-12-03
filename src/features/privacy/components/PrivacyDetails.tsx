@@ -6,7 +6,7 @@ export function PrivacyDetails() {
     <Container className="max-w-[900px] space-y-8 leading-[1.75] text-muted">
       <div>
         <h2 className="mb-2 text-2xl font-bold text-ink">What the assessment collects</h2>
-        <p>If you complete the form, it collects your name, work email, company, optional website, business type, workflow concerns, approximate enquiry volume, timing and any process details you choose to share.</p>
+        <p>If you complete the form, it collects your name, work email, phone number (for contact and review requests), company, optional website, business type, workflow concerns, approximate enquiry volume, timing and any process details you choose to share.</p>
       </div>
       <div>
         <h2 className="mb-2 text-2xl font-bold text-ink">How it is used</h2>
