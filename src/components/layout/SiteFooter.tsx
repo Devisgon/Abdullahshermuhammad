@@ -20,6 +20,7 @@ export function SiteFooter() {
           <Link className={footerLink} href="/assessment">Free assessment</Link>
           <Link className={footerLink} href="/case-studies">Selected work</Link>
           <Link className={footerLink} href="/pricing">Engagement options</Link>
+          <Link className={footerLink} href="/blog/">Blog</Link>
           <Link className={footerLink} href="/faq">FAQ</Link>
         </div>
         <div className="flex flex-col items-start gap-3">

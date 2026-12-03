@@ -1,3 +1,4 @@
+import { posts } from '@/content/blog';
 import type { MetadataRoute } from 'next';
 import { industries } from '@/content/industries';
 import { offerPaths } from '@/content/offers';
@@ -15,6 +16,7 @@ const pages = [
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     ...pages,
+    '/blog/', ...posts.map(post => post.path),
     ...offerPaths.map(slug => `/${slug}/`),
     ...projects.map(project => projectPath(project.slug)),
     ...Object.keys(industries).map(slug => `/industries/${slug}/`),
