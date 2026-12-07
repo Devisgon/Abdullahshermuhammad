@@ -214,6 +214,12 @@ export default function Callback() {
         you decide who should have received it, when the backup should have
         stepped in and what should close the task.
       </p>
+      <p>
+        Related guide ·{' '}
+        <Link href="/blog/voice-agent-tool-verification/">
+          How to verify a booking before closing the callback task
+        </Link>
+      </p>
     </Article>
   );
 }

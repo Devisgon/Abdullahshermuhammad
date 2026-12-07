@@ -39,7 +39,62 @@ export const invoicePost = {
   cover: '/images/blog/ai-invoice-approval.webp',
   date: '2026-12-03',
 };
+export const duplicatePost = {
+  title: 'How to Catch an Invoice That Was Emailed Twice',
+  description:
+    'Learn how AI-powered duplicate invoice detection compares supplier IDs, invoice numbers and amounts to prevent duplicate payments and automate invoice validation.',
+  path: '/blog/duplicate-invoice-detection-automation/',
+  cover: '/images/blog/duplicate-invoice-detection-automation.webp',
+  alt: 'AI-powered duplicate invoice detection comparing supplier invoices before payment approval',
+  date: '2026-12-07',
+  category: 'AI & Business Process Automation',
+};
+export const rfqPost = {
+  title: 'How to Scope an RFQ-to-Quote Automation Pilot',
+  description:
+    'Learn how to scope an RFQ automation prototype, extract requirements, validate pricing and generate estimator-approved quotes with a custom automation pilot.',
+  path: '/blog/rfq-automation-prototype/',
+  cover: '/images/blog/rfq-automation-prototype.webp',
+  alt: 'AI-powered RFQ automation workflow converting customer attachments into estimator-approved quotations',
+  date: '2026-12-07',
+  category: 'AI & Business Process Automation',
+};
+export const verifyPost = {
+  title: 'Your Phone Agent Says It Booked the Job. Did It?',
+  description:
+    'Learn how voice agent tool verification prevents false booking confirmations, validates backend actions and ensures AI appointments are actually saved.',
+  path: '/blog/voice-agent-tool-verification/',
+  cover: '/images/blog/voice-agent-tool-verification.webp',
+  alt: 'AI voice agent verifying a saved appointment before confirming a customer booking',
+  date: '2026-12-07',
+  category: 'AI Voice Agents & Business Automation',
+};
+export const handoffPost = {
+  title: 'Why a Phone Bot Selects the Wrong Tool During a Handoff',
+  description:
+    'Learn why AI voice agents select incorrect tools during call handoffs and how to prevent failed transfers, disconnected calls and lost sales opportunities.',
+  path: '/blog/voice-agent-tool-selection/',
+  cover: '/images/blog/voice-agent-tool-selection.webp',
+  alt: 'AI voice agent selecting the correct call transfer tool instead of disconnecting a customer',
+  date: '2026-12-07',
+  category: 'AI Voice Agents & Business Automation',
+};
+export const costPost = {
+  title: 'What Does an AI Receptionist Cost per Booked Job?',
+  description:
+    'Calculate your AI receptionist cost per booking, including phone charges, AI usage and callback labor. Build a smarter voice automation budget.',
+  path: '/blog/ai-receptionist-cost-per-booking/',
+  cover: '/images/blog/ai-receptionist-cost-per-booking.webp',
+  alt: 'AI receptionist cost analysis comparing phone expenses, AI model usage, callback labor and confirmed customer bookings',
+  date: '2026-12-07',
+  category: 'AI Voice Agents & Business Automation',
+};
 export const posts = [
+  duplicatePost,
+  rfqPost,
+  verifyPost,
+  handoffPost,
+  costPost,
   estimatePost,
   callbackPost,
   missedPost,

@@ -246,6 +246,12 @@ export default function Overflow() {
         you choose one coverage rule, define when a person takes over and agree
         how to measure the result.
       </p>
+      <p>
+        Related guide ·{' '}
+        <Link href="/blog/ai-receptionist-cost-per-booking/">
+          Calculate your cost per confirmed booking
+        </Link>
+      </p>
     </Article>
   );
 }

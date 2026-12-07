@@ -5,7 +5,7 @@ import { Breadcrumbs } from '@/components/seo/Breadcrumbs';
 import { createPageMetadata, siteUrl, siteName } from '@/lib/seo';
 import type { posts } from '@/content/blog';
 
-type Post = (typeof posts)[number] & { alt?: string };
+type Post = (typeof posts)[number] & { alt?: string; category?: string };
 
 export function articleMetadata(post: Post, title = post.title): Metadata {
   const base = createPageMetadata({ ...post, title });
@@ -27,7 +27,12 @@ export function articleMetadata(post: Post, title = post.title): Metadata {
       publishedTime: post.date,
       images,
     },
-    twitter: { title, description: post.description, card: 'summary_large_image', images },
+    twitter: {
+      title,
+      description: post.description,
+      card: 'summary_large_image',
+      images,
+    },
   };
 }
 
@@ -88,6 +93,7 @@ export function Article({
     description: post.description,
     image: siteUrl + post.cover,
     datePublished: post.date,
+    articleSection: post.category,
     mainEntityOfPage: siteUrl + post.path,
     author: { '@type': 'Person', name: siteName, url: siteUrl + '/about/' },
   };
@@ -109,7 +115,12 @@ export function Article({
         </h1>
         <p className="text-base text-muted">
           By <Link href="/about/">{siteName}</Link> ·{' '}
-          <time dateTime={post.date}>3 December 2026</time>
+          <time dateTime={post.date}>
+            {new Intl.DateTimeFormat('en-GB', {
+              dateStyle: 'long',
+              timeZone: 'UTC',
+            }).format(new Date(post.date))}
+          </time>
         </p>
         <Image
           src={post.cover}

@@ -223,6 +223,12 @@ export default function Estimate() {
         <Link href="/ai-automation/">automated estimate drafting</Link> can save
         time and where your estimator needs to step in.
       </p>
+      <p>
+        Related guide ·{' '}
+        <Link href="/blog/rfq-automation-prototype/">
+          How to turn customer attachments into an estimator-approved quote
+        </Link>
+      </p>
     </Article>
   );
 }

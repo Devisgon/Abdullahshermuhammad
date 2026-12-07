@@ -258,6 +258,12 @@ export default function MissedCalls() {
         bookings. I’ll help you identify the first point where enquiries go
         unanswered and choose a practical fix.
       </p>
+      <p>
+        Related guide ·{' '}
+        <Link href="/blog/voice-agent-tool-selection/">
+          How to test a live call transfer
+        </Link>
+      </p>
     </Article>
   );
 }

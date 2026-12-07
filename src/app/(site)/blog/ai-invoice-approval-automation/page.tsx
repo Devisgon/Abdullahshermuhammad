@@ -267,6 +267,12 @@ export default function Invoice() {
         what should pass, what should stop and who should review each exception
         before connecting a live accounting system.
       </p>
+      <p>
+        Related guide ·{' '}
+        <Link href="/blog/duplicate-invoice-detection-automation/">
+          How to check a supplier invoice that arrives twice
+        </Link>
+      </p>
     </Article>
   );
 }
