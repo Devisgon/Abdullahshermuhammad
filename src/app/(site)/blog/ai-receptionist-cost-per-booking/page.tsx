@@ -229,6 +229,7 @@ export default function Page() {
         verified bookings. I’ll help you compare coverage options and agree on
         the cost and service targets your pilot should meet.
       </p>
+      <p><Link href="/blog/ai-agent-cost-controls/">Set a budget for repeated paid lookups</Link></p>
     </Article>
   );
 }

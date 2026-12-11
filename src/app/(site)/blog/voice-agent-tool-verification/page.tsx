@@ -252,6 +252,7 @@ export default function Page() {
         entry or failed lookup. I’ll replay the call and identify exactly where
         the spoken promise diverged from the saved record.
       </p>
+      <p><Link href="/blog/voice-ai-latency/">Measure the delay on a scheduling call</Link></p>
     </Article>
   );
 }

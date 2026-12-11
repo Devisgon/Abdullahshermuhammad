@@ -89,7 +89,57 @@ export const costPost = {
   date: '2026-12-07',
   category: 'AI Voice Agents & Business Automation',
 };
+export const latencyPost = {
+  "title": "Where Does the Delay Come From in an AI Phone Call?",
+  "description": "Discover what causes voice AI latency, how to measure AI receptionist response times and how to optimise AI phone agents for natural customer conversations.",
+  "path": "/blog/voice-ai-latency/",
+  "cover": "/images/blog/voice-ai-latency-optimisation.webp",
+  "alt": "Voice AI latency analysis showing speech recognition, AI processing, calendar lookup and voice response delays",
+  "date": "2026-12-11",
+  "category": "AI Voice Agents & Business Automation"
+};
+export const controlsPost = {
+  "title": "How to Cap an AI Agent That Keeps Repeating a Paid Lookup",
+  "description": "Learn how AI agent cost controls, per-task budgets, caching and stop rules prevent repeated paid API calls and unpredictable automation expenses.",
+  "path": "/blog/ai-agent-cost-controls/",
+  "cover": "/images/blog/ai-agent-cost-controls.webp",
+  "alt": "AI agent cost controls preventing repeated paid API calls through caching and budget limits",
+  "date": "2026-12-11",
+  "category": "AI & Business Process Automation"
+};
+export const instructionPost = {
+  "title": "When a Voice Agent Outgrows Its Instructions",
+  "description": "Improve voice agent instruction design by separating core instructions from dynamic business policies, reducing prompt complexity and improving call accuracy.",
+  "path": "/blog/voice-agent-instruction-design/",
+  "cover": "/images/blog/voice-agent-instruction-design.webp",
+  "alt": "AI voice agent instruction architecture separating core prompts from dynamic business policy retrieval",
+  "date": "2026-12-11",
+  "category": "AI & Business Process Automation"
+};
+export const citationPost = {
+  "title": "RAG Citation Accuracy: Can Your Support Chatbot Prove Where Its Answer Came From?",
+  "description": "Improve RAG citation accuracy with source verification, passage-level testing and custom AI chatbot audits. Build reliable, evidence-backed AI support systems.",
+  "path": "/blog/rag-citation-accuracy/",
+  "cover": "/images/blog/rag-citation-accuracy-ai-chatbot.webp",
+  "alt": "AI chatbot verifying answers against original knowledge base documents using RAG citation accuracy testing",
+  "date": "2026-12-11",
+  "category": "AI & Business Process Automation"
+};
+export const freshnessPost = {
+  "title": "Why Your AI Chatbot Still Answers With Last Month’s Policy",
+  "description": "Improve chatbot knowledge freshness by identifying outdated documents, stale caches and retrieval errors. Test and update your AI chatbot with confidence.",
+  "path": "/blog/chatbot-knowledge-freshness/",
+  "cover": "/images/blog/chatbot-knowledge-freshness.webp",
+  "alt": "AI chatbot knowledge freshness audit comparing outdated and updated business policy documents",
+  "date": "2026-12-11",
+  "category": "AI & Business Process Automation"
+};
 export const posts = [
+  latencyPost,
+  controlsPost,
+  instructionPost,
+  citationPost,
+  freshnessPost,
   duplicatePost,
   rfqPost,
   verifyPost,

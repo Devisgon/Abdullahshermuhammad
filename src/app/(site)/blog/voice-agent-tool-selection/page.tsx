@@ -241,6 +241,7 @@ export default function Page() {
         details removed. I’ll compare their tool choices, phone events and
         recovery steps, then test silence, interruptions and unavailable staff.
       </p>
+      <p><Link href="/blog/voice-agent-instruction-design/">Design and test voice agent instructions</Link></p>
     </Article>
   );
 }
