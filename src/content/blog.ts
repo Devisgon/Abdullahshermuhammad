@@ -134,7 +134,58 @@ export const freshnessPost = {
   "date": "2026-12-11",
   "category": "AI & Business Process Automation"
 };
+export const evaluationPost = {
+  "title": "How to Evaluate a Knowledge Bot Before Staff Rely on It",
+  "description": "Learn how to build a RAG evaluation dataset, test chatbot accuracy, validate retrieved knowledge and identify escalation failures before deployment.",
+  "path": "/blog/rag-evaluation-dataset/",
+  "cover": "/images/blog/rag-evaluation-dataset.webp",
+  "alt": "RAG evaluation dataset testing AI knowledge bot retrieval accuracy and escalation behaviour",
+  "date": "2026-12-12",
+  "category": "AI & Business Process Automation"
+};
+export const architecturePost = {
+  "title": "When a Simpler AI Pipeline Earns Its Place in Production",
+  "description": "Learn how AI architecture evaluation compares accuracy, cost, latency and reliability to determine whether a simpler AI pipeline is better for production.",
+  "path": "/blog/ai-architecture-evaluation/",
+  "cover": "/images/blog/ai-architecture-evaluation.webp",
+  "alt": "AI architecture evaluation comparing complex and simplified AI pipelines for production performance",
+  "date": "2026-12-12",
+  "category": "AI Development & Architecture"
+};
+export const helpdeskPost = {
+  "title": "Chatbot Helpdesk Integration: What Information Should Travel From Chatbot to Support Ticket?",
+  "description": "Improve customer support with chatbot helpdesk integration. Automatically transfer customer requests, attempted fixes and conversation history to human agents.",
+  "path": "/blog/chatbot-helpdesk-integration/",
+  "cover": "/images/blog/chatbot-helpdesk-integration.webp",
+  "alt": "Chatbot helpdesk integration carrying customer context from a conversation into a support ticket",
+  "date": "2026-12-12",
+  "category": "AI & Business Process Automation"
+};
+export const supportCallbackPost = {
+  "title": "Support Callback Tracking: How to Keep a Promised Customer Callback From Disappearing",
+  "description": "Prevent missed customer callbacks with automated support callback tracking, assigned ownership, deadline monitoring and intelligent escalation workflows.",
+  "path": "/blog/support-callback-tracking/",
+  "cover": "/images/blog/support-callback-tracking.webp",
+  "alt": "Support callback tracking connecting a customer promise with a task and callback deadline",
+  "date": "2026-12-12",
+  "category": "AI & Business Process Automation"
+};
+export const calendarPost = {
+  "title": "AI Calendar Integration: Why Your Voice Agent Books Appointments on the Wrong Day",
+  "description": "Fix incorrect AI appointment bookings, time zone errors and duplicate calendar entries with custom AI calendar integration solutions by Abdullah Sher Muhammad.",
+  "path": "/blog/ai-calendar-integration/",
+  "cover": "/images/blog/ai-calendar-integration.webp",
+  "alt": "AI calendar integration detecting a mismatch between a requested Tuesday appointment and a saved Wednesday booking",
+  "date": "2026-12-12",
+  "category": "AI Voice Agents & Business Automation"
+};
 export const posts = [
+  evaluationPost,
+  architecturePost,
+  helpdeskPost,
+  supportCallbackPost,
+  calendarPost,
+
   latencyPost,
   controlsPost,
   instructionPost,
