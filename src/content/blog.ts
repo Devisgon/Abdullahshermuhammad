@@ -179,7 +179,68 @@ export const calendarPost = {
   "date": "2026-12-12",
   "category": "AI Voice Agents & Business Automation"
 };
+export const batch21Post = {
+  "title": "How to Test a Booking Workflow Across Time Zones",
+  "description": "Learn how appointment timezone testing prevents incorrect dates, missed appointments and AI calendar booking errors across international time zones.",
+  "alt": "AI appointment timezone testing across customer, office and calendar time zones",
+  "category": "AI & Business Process Automation",
+  "path": "/blog/appointment-timezone-testing/",
+  "cover": "/images/blog/appointment-timezone-testing.webp",
+  "date": "2026-12-14"
+};
+export const batch22Post = {
+  "title": "How to Update Many Client Workflows Without Patching Every Copy",
+  "description": "Learn how multi-tenant workflow configuration helps agencies manage client-specific policies, consolidate automation and reduce duplicate workflow maintenance.",
+  "alt": "Multi-tenant workflow configuration with shared automation logic and individual client business rules",
+  "category": "AI & Business Process Automation",
+  "path": "/blog/multi-tenant-workflow-configuration/",
+  "cover": "/images/blog/multi-tenant-workflow-configuration.webp",
+  "date": "2026-12-14"
+};
+export const batch23Post = {
+  "title": "From Signed Contract to Ready-to-Use Client Workspace",
+  "description": "Automate client onboarding from signed contracts to payments, intake forms, project folders and client workspaces with a custom onboarding workflow.",
+  "alt": "Automated client onboarding workflow connecting signed contracts, deposits, intake forms and client workspaces",
+  "category": "AI & Business Process Automation",
+  "path": "/blog/client-onboarding-automation/",
+  "cover": "/images/blog/client-onboarding-automation.webp",
+  "date": "2026-12-14"
+};
+export const batch24Post = {
+  "title": "What Should a Client See While Onboarding Is Blocked?",
+  "description": "Discover how a client onboarding portal manages missing documents, tracks responsibilities, communicates delays and automates client onboarding.",
+  "alt": "Client onboarding portal displaying missing documents, task owners and next actions",
+  "category": "AI & Business Process Automation",
+  "path": "/blog/client-onboarding-portal/",
+  "cover": "/images/blog/client-onboarding-portal.webp",
+  "date": "2026-12-14"
+};
+export const batch25Post = {
+  "title": "Why One Stripe Event Creates Two Database Records",
+  "description": "Learn how Stripe webhook deduplication prevents duplicate payment records, billing errors and reconciliation problems using reliable event processing.",
+  "alt": "Stripe webhook deduplication preventing duplicate payment records in a business database",
+  "category": "Payment Integration & Business Automation",
+  "path": "/blog/stripe-webhook-deduplication/",
+  "cover": "/images/blog/stripe-webhook-deduplication.webp",
+  "date": "2026-12-14"
+};
+export const batch26Post = {
+  "title": "How to Prevent a Customer Buying the Same Subscription Twice",
+  "description": "Learn how to prevent duplicate SaaS subscriptions, Stripe double billing and checkout errors with subscription validation, idempotency and reliable testing.",
+  "alt": "SaaS subscription checkout system preventing duplicate Stripe subscriptions and double billing",
+  "category": "SaaS Development & Payment Integrations",
+  "path": "/blog/duplicate-saas-subscriptions/",
+  "cover": "/images/blog/duplicate-saas-subscriptions.webp",
+  "date": "2026-12-14"
+};
 export const posts = [
+  batch21Post,
+  batch22Post,
+  batch23Post,
+  batch24Post,
+  batch25Post,
+  batch26Post,
+
   evaluationPost,
   architecturePost,
   helpdeskPost,

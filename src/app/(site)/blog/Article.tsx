@@ -84,7 +84,7 @@ export function Article({
   post: Post;
   children: React.ReactNode;
   cta: string;
-  banner: string;
+  banner?: string;
 }) {
   const schema = {
     '@context': 'https://schema.org',
@@ -131,9 +131,11 @@ export function Article({
           className="w-full rounded-xl"
         />
         {children}
-        <Link className="block" href="/book-call/">
-          <Banner src={banner} alt={cta} />
-        </Link>
+        {banner && (
+          <Link className="block" href="/book-call/">
+            <Banner src={banner} alt={cta} />
+          </Link>
+        )}
         <Link
           className="inline-block rounded-lg bg-brand px-5 py-3 font-bold text-white"
           href="/book-call/"
