@@ -233,7 +233,68 @@ export const batch26Post = {
   "cover": "/images/blog/duplicate-saas-subscriptions.webp",
   "date": "2026-12-14"
 };
+export const batch27Post = {
+  "title": "How to Reconcile Successive Charges After Checkout",
+  "description": "Learn how SaaS payment reconciliation helps identify unexpected Stripe charges, match invoices and subscriptions, and resolve billing discrepancies.",
+  "path": "/blog/saas-payment-reconciliation/",
+  "cover": "/images/blog/saas-payment-reconciliation.webp",
+  "alt": "SaaS payment reconciliation connecting receipts and a financial ledger",
+  "date": "2026-12-15",
+  "category": "SaaS Development & Payment Automation"
+};
+export const batch28Post = {
+  "title": "Should Each SaaS Customer Get a Separate Database? A Complete Guide to Multi-Tenant Database Design",
+  "description": "Compare shared and separate databases for SaaS. Learn about tenant isolation, backups, scalability and custom multi-tenant database development.",
+  "path": "/blog/multi-tenant-database-design/",
+  "cover": "/images/blog/multi-tenant-database-design-saas.webp",
+  "alt": "Shared and separate database architecture for multi-tenant SaaS applications",
+  "date": "2026-12-15",
+  "category": "SaaS Development"
+};
+export const batch29Post = {
+  "title": "How to Onboard SaaS Tenants When Each Has Its Own Database",
+  "description": "Automate SaaS tenant onboarding, database creation, schema migrations and failed-setup recovery with custom tenant provisioning automation.",
+  "path": "/blog/tenant-provisioning-automation/",
+  "cover": "/images/blog/tenant-provisioning-automation.webp",
+  "alt": "Tenant provisioning automation validating databases before workspace activation",
+  "date": "2026-12-15",
+  "category": "SaaS Development & Automation"
+};
+export const batch30Post = {
+  "title": "How to Import a Customer CSV Without Exhausting Memory",
+  "description": "Learn how CSV batch import prevents memory exhaustion, handles rejected rows and improves large customer data imports with scalable processing.",
+  "path": "/blog/csv-batch-import/",
+  "cover": "/images/blog/csv-batch-import-memory-optimization.webp",
+  "alt": "Scalable CSV batch import processing large datasets in bounded batches",
+  "date": "2026-12-15",
+  "category": "Data Migration & Business Automation"
+};
+export const batch31Post = {
+  "title": "What Should Happen After a Customer Import Times Out? A Guide to Background Import Jobs",
+  "description": "Prevent CSV import timeouts, duplicate records and lost progress with background import jobs, persistent status tracking and safe import recovery.",
+  "path": "/blog/background-import-jobs-recovery/",
+  "cover": "/images/blog/background-import-jobs-recovery.webp",
+  "alt": "Background import recovery preserving committed records and progress",
+  "date": "2026-12-15",
+  "category": "Data Migration & Business Automation"
+};
+export const batch32Post = {
+  "title": "How to Tell a Customer Exactly Which CSV Import Rows Failed",
+  "description": "Learn how to build a CSV import error report with row-level validation, actionable error messages and safe retries for smoother customer onboarding.",
+  "path": "/blog/csv-import-error-report/",
+  "cover": "/images/blog/csv-import-error-report.webp",
+  "alt": "CSV import error report highlighting a failed field for correction",
+  "date": "2026-12-15",
+  "category": "Data Migration & Business Automation"
+};
 export const posts = [
+  batch27Post,
+  batch28Post,
+  batch29Post,
+  batch30Post,
+  batch31Post,
+  batch32Post,
+
   batch21Post,
   batch22Post,
   batch23Post,
