@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { batch24Post } from "@/content/blog";
-import { Article, Comparison, articleMetadata } from "../Article";
+import { Article, Banner, Comparison, articleMetadata } from "../Article";
 
 export const metadata = articleMetadata(batch24Post, "Client Onboarding Portal: Manage Delays & Missing Documents");
 
-export default function Page() { return (<Article post={batch24Post} cta="Get your custom onboarding portal">
+export default function Page() { return (<Article banner="client-onboarding-portal-consultation" post={batch24Post} cta="Get your custom onboarding portal">
 <p>{"Your client has signed the contract."}</p>
 <p>{"Your team is ready to begin."}</p>
 <p>{"But one missing document, an outstanding payment or an unapproved requirement is preventing the project from moving forward."}</p>
@@ -102,6 +102,7 @@ export default function Page() { return (<Article post={batch24Post} cta="Get yo
 <p>{"20 clients × 15 minutes = 300 minutes."}</p>
 <p>{"That represents five hours of administrative time saved in that week under the stated assumptions. Monthly new-client volume alone does not establish how many clients are simultaneously onboarding."}</p>
 <p>{"Actual results would depend on client behaviour, implementation quality and workflow complexity."}</p>
+<Banner src="client-onboarding-portal-hook" alt="Show the blocker. Show the next action. document tray with a missing slot and approval card." />
 <h2>{"Practical Case Study 2: Accounting and Bookkeeping Firm"}</h2>
 <p>{"Illustrative implementation scenario."}</p>
 <h3>{"The Problem"}</h3>

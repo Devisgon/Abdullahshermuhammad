@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { batch22Post } from "@/content/blog";
-import { Article, Comparison, articleMetadata } from "../Article";
+import { Article, Banner, Comparison, articleMetadata } from "../Article";
 
 export const metadata = articleMetadata(batch22Post, "Multi-Tenant Workflow Configuration: One Workflow, Many Clients");
 
-export default function Page() { return (<Article post={batch22Post} cta="Book a workflow consolidation consultation">
+export default function Page() { return (<Article banner="multi-tenant-workflow-configuration-consultation" post={batch22Post} cta="Book a workflow consolidation consultation">
 <p>{"Your automation agency just signed its twentieth client. Congratulations. But now you have twenty workflows to maintain every time a business rule changes."}</p>
 <p>{"What started as a simple automation template has become a collection of duplicated workflows, inconsistent configurations and expensive maintenance responsibilities."}</p>
 <p>{"One client requires manager approval. Another operates outside standard business hours. A third needs a different notification channel."}</p>
@@ -60,6 +60,7 @@ export default function Page() { return (<Article post={batch22Post} cta="Book a
 <p>{"When a request arrives, the system retrieves the appropriate client’s configuration and applies the correct operating hours, approval policy and escalation channel."}</p>
 <p>{"If the request validation logic needs an improvement, developers can update the shared component rather than independently patching both workflows."}</p>
 <p>{"Each client’s individual policies remain intact."}</p>
+<Banner src="multi-tenant-workflow-configuration-hook" alt="Shared logic. Individual client rules. modular configuration cards around a precision central mechanism." />
 <h2>{"Practical Example 2: Consolidating 25 Client Automations"}</h2>
 <p>{"Illustrative implementation scenario."}</p>
 <p>{"Imagine a consultancy operating 25 separate lead qualification workflows. A new requirement introduces additional validation before leads are sent to a CRM."}</p>

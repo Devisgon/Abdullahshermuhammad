@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { batch26Post } from "@/content/blog";
-import { Article, Comparison, articleMetadata } from "../Article";
+import { Article, Banner, Comparison, articleMetadata } from "../Article";
 
 export const metadata = articleMetadata(batch26Post, "Duplicate SaaS Subscriptions: How to Prevent Double Billing");
 
-export default function Page() { return (<Article post={batch26Post} cta="Book a subscription checkout review">
+export default function Page() { return (<Article banner="duplicate-saas-subscriptions-consultation" post={batch26Post} cta="Book a subscription checkout review">
 <p>{"Your customer wanted one subscription. Your software created two. Now they want a refund instead of continuing to use your product."}</p>
 <p>{"Imagine launching a SaaS platform with a monthly subscription costing $49."}</p>
 <p>{"A customer selects a plan, enters their payment details and completes the checkout. However, because of a slow internet connection or delayed confirmation, they return to the pricing page and attempt to subscribe again."}</p>
@@ -103,6 +103,7 @@ export default function Page() { return (<Article post={batch26Post} cta="Book a
 <p>{"If the customer is eligible for a new subscription, the system creates one controlled checkout attempt."}</p>
 <p>{"After payment, verified webhook processing updates the subscription record and grants the appropriate product access."}</p>
 <p>{"The result is a more predictable billing experience. Keep access activation tied to verified business prerequisites, as in a reliable "}<Link href="/blog/client-onboarding-automation/">{"client onboarding workflow"}</Link>{"."}</p>
+<Banner src="duplicate-saas-subscriptions-hook" alt="One subscription. One intended charge. subscription cards with a protective gate permitting a single card." />
 <h2>{"Practical Example 1: Duplicate Subscription From a Double Click"}</h2>
 <p>{"Consider an illustrative project management SaaS charging $49 per month."}</p>
 <p>{"A customer clicks the subscribe button twice because the page is slow."}</p>

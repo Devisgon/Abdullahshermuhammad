@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { batch23Post } from "@/content/blog";
-import { Article, Comparison, articleMetadata } from "../Article";
+import { Article, Banner, Comparison, articleMetadata } from "../Article";
 
 export const metadata = articleMetadata(batch23Post, "Client Onboarding Automation: From Contract to Workspace");
 
-export default function Page() { return (<Article post={batch23Post} cta="Book an onboarding automation consultation">
+export default function Page() { return (<Article banner="client-onboarding-automation-consultation" post={batch23Post} cta="Book an onboarding automation consultation">
 <p>{"Your client has signed the contract. Your sales team has closed the deal. But your operations team is still copying information between five different applications."}</p>
 <p>{"Someone needs to send the welcome email."}</p>
 <p>{"Someone needs to check the deposit."}</p>
@@ -78,6 +78,7 @@ export default function Page() { return (<Article post={batch23Post} cta="Book a
 <p>{"For example, the system can create an internal folder, prepare a project template, collect basic client requirements and draft a welcome message."}</p>
 <p>{"However, access to paid deliverables, confidential resources and billable project activities should remain controlled by the business’s contractual and payment policies."}</p>
 <p>{"This distinction prevents the entire onboarding process from becoming unnecessarily dependent on one payment event."}</p>
+<Banner src="client-onboarding-automation-hook" alt="Automate preparation. Control activation. signed contract, folder and workspace key." />
 <h2>{"Practical Example 1: Digital Marketing Agency Onboarding"}</h2>
 <p>{"Illustrative implementation scenario."}</p>
 <p>{"Consider a digital marketing agency that manages website development, paid advertising and social media services."}</p>

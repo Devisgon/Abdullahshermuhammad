@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { batch21Post } from "@/content/blog";
-import { Article, Comparison, articleMetadata } from "../Article";
+import { Article, Banner, Comparison, articleMetadata } from "../Article";
 
 export const metadata = articleMetadata(batch21Post, "Appointment Timezone Testing: Prevent Booking Errors");
 
-export default function Page() { return (<Article post={batch21Post} cta="Book a scheduling integration audit">
+export default function Page() { return (<Article banner="appointment-timezone-testing-consultation" post={batch21Post} cta="Book a scheduling integration audit">
 <p>{"Your customer requested an appointment for Monday."}</p>
 <p>{"Your AI receptionist confirmed Monday."}</p>
 <p>{"Your automation workflow reported success."}</p>
@@ -99,6 +99,7 @@ export default function Page() { return (<Article post={batch21Post} cta="Book a
 <p>{"A custom scheduling workflow developed by Abdullah Sher Muhammad can:"}</p>
 <ul className="list-disc space-y-2 pl-6"><li>{"Capture the customer’s time zone."}</li><li>{"Resolve the requested local date and time."}</li><li>{"Convert the appointment into a canonical UTC timestamp."}</li><li>{"Validate the destination calendar event."}</li><li>{"Send a confirmation using the customer’s local time."}</li></ul>
 <p>{"The expected outcome is a consistent appointment across the AI receptionist, business calendar and customer confirmation."}</p>
+<Banner src="appointment-timezone-testing-hook" alt="One appointment. Different local dates. ivory clocks and calendar tiles." />
 <h2>{"Practical Example 2: Healthcare Appointment Scheduling During Daylight Saving Time"}</h2>
 <p>{"Illustrative implementation scenario."}</p>
 <p>{"A healthcare appointment platform serves patients in multiple US time zones. A patient requests an appointment for March 14, 2027, at 2:30 AM in New York."}</p>

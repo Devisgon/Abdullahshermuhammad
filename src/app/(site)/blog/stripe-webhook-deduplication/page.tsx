@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { batch25Post } from "@/content/blog";
-import { Article, Comparison, articleMetadata } from "../Article";
+import { Article, Banner, Comparison, articleMetadata } from "../Article";
 
 export const metadata = articleMetadata(batch25Post, "Stripe Webhook Deduplication: Prevent Duplicate Payment Records");
 
-export default function Page() { return (<Article post={batch25Post} cta="Book a Stripe Billing Reliability Audit">
+export default function Page() { return (<Article banner="stripe-webhook-deduplication-consultation" post={batch25Post} cta="Book a Stripe Billing Reliability Audit">
 <p>{"One customer. One successful payment. Two database records."}</p>
 <p>{"Your Stripe dashboard shows a payment of $250. However, your internal billing dashboard reports $500."}</p>
 <p>{"The customer has not necessarily been charged twice. Your application may have processed the same payment notification more than once."}</p>
@@ -78,6 +78,7 @@ export default function Page() { return (<Article post={batch25Post} cta="Book a
 <h3>{"Step 7: Reconcile Payment Records"}</h3>
 <p>{"Compare internal billing records with Stripe payment and balance transaction information. Investigate missing, duplicated or inconsistent records."}</p>
 <p>{"Preventing repeated webhook effects is separate from "}<Link href="/blog/duplicate-saas-subscriptions/">{"preventing duplicate SaaS subscriptions"}</Link>{" created by independent checkout attempts."}</p>
+<Banner src="stripe-webhook-deduplication-hook" alt="One payment. One financial effect. duplicate receipt cards and a filter producing one verified receipt." />
 <h2>{"Practical Example 1: SaaS Subscription Payment Recorded Twice"}</h2>
 <p>{"Illustrative implementation scenario."}</p>
 <p>{"A SaaS platform charges a customer $99 for a monthly subscription."}</p>
