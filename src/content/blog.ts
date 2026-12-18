@@ -287,7 +287,25 @@ export const batch32Post = {
   "date": "2026-12-15",
   "category": "Data Migration & Business Automation"
 };
+export const batch33Post = {"title": "Why One Dashboard Edit Refreshes Unrelated Data", "description": "Learn how dashboard cache invalidation reduces unnecessary API requests, improves responsiveness and prevents unrelated data from refreshing.", "path": "/blog/dashboard-cache-invalidation/", "cover": "/images/blog/dashboard-cache-invalidation.webp", "alt": "Dashboard cache invalidation showing targeted query updates instead of unnecessary data refetching", "date": "2026-12-18", "category": "Software Development & Performance Optimization"};
+export const batch34Post = {"title": "When Should a Dashboard Wait for Fresh Data?", "description": "Learn how dashboard data freshness prevents outdated operational decisions using intelligent caching, live updates and custom dashboard development.", "path": "/blog/dashboard-data-freshness/", "cover": "/images/blog/dashboard-data-freshness.webp", "alt": "Real-time operational dashboard comparing cached data, loading states and verified fresh dispatch information", "date": "2026-12-18", "category": "Software Development & Dashboard Engineering"};
+export const batch35Post = {"title": "Why Your Quote Form Reloads and Loses the Customer’s Place", "description": "Improve React form submission UX, prevent unexpected page reloads, preserve customer information and reduce lost enquiries with reliable lead forms.", "path": "/blog/react-form-submission-ux/", "cover": "/images/blog/react-form-submission-ux.webp", "alt": "React form submission UX showing customer enquiry preservation, validation errors and successful submission confirmation", "date": "2026-12-18", "category": "Web Development & Conversion Optimization"};
+export const batch36Post = {"title": "How to Preserve a Long Form When the Customer Refreshes", "description": "Learn how web form draft persistence prevents lost customer enquiries using autosave, expiring drafts and reliable form recovery solutions.", "path": "/blog/web-form-draft-persistence/", "cover": "/images/blog/web-form-draft-persistence.webp", "alt": "Web form draft persistence restoring customer estimate form data after an unexpected browser refresh", "date": "2026-12-18", "category": "Custom Software Development & UX"};
+export const batch37Post = {"title": "Why a Contact Form Works Locally but Fails on the Live Website", "description": "Contact form emails working locally but failing on your live website? Discover SMTP, Vercel, DNS and email delivery issues and how to fix them.", "path": "/blog/production-contact-form-email/", "cover": "/images/blog/production-contact-form-email.webp", "alt": "Production contact form email delivery audit tracing website enquiries from server submission to customer inbox", "date": "2026-12-18", "category": "Web Development & Software Integration"};
+export const batch38Post = {"title": "What Proof Should a Contact Page Give After Submission?", "description": "Learn how contact form confirmation, reference numbers and website enquiry tracking help prevent lost leads and improve customer confidence.", "path": "/blog/contact-form-confirmation/", "cover": "/images/blog/contact-form-confirmation-enquiry-tracking.webp", "alt": "Website contact form confirmation system showing saved enquiries, reference numbers and email delivery status", "date": "2026-12-18", "category": "Web Development & Business Automation"};
+export const batch39Post = {"title": "Where Do You Find the First Users for a Niche MVP?", "description": "Learn how to find your first users for an MVP, recruit design partners, validate real workflows and build a niche product customers actually need.", "path": "/blog/first-users-for-mvp/", "cover": "/images/blog/first-users-for-mvp.webp", "alt": "SaaS founder identifying first MVP users through dispatcher workflow validation and design-partner recruitment", "date": "2026-12-18", "category": "MVP Development & SaaS Development"};
+export const batch40Post = {"title": "Which Assumptions Deserve Testing Before an MVP Build?", "description": "Learn how an MVP validation sprint helps founders test customer problems, buying intent and product assumptions before investing in software development.", "path": "/blog/mvp-validation-sprint/", "cover": "/images/blog/mvp-validation-sprint.webp", "alt": "MVP validation sprint testing customer problems, existing workarounds and pilot commitments before development", "date": "2026-12-18", "category": "Startup & MVP Development"};
+
 export const posts = [
+  batch33Post,
+  batch34Post,
+  batch35Post,
+  batch36Post,
+  batch37Post,
+  batch38Post,
+  batch39Post,
+  batch40Post,
+
   batch27Post,
   batch28Post,
   batch29Post,
