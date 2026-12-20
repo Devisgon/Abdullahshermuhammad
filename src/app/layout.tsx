@@ -31,6 +31,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return <html lang="en" suppressHydrationWarning>
     <head>
       <meta name="msvalidate.01" content="7395FE97494B8D13871BB0B96853B25C" />
+      <meta name="google-adsense-account" content="ca-pub-1475874554282017" />
       <script dangerouslySetInnerHTML={{ __html: initializeTheme }} />
       <script dangerouslySetInnerHTML={{ __html: `window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
